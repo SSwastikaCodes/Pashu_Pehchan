@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="chat-container">
+        <div class="chat-history">
+            {% if answer %}
+                {% for msg in history %}
+                    <div class="chat-message user">
+                        <div class="message">{{ msg.question }}</div>
+                    </div>
+                    <div class="chat-message bot">
+                        <div class="message">{{ msg.answer }}</div>
+                    </div>
+                {% endfor %}
+            {% endif %}
+        </div>
+
+        <form method="POST" class="chat-input">
+            <textarea name="question" placeholder="Type a message..." required></textarea>
+            <button type="submit">&#9658;</button>
+        </form>
+    </div>
+</body>
+
+</html>
+
+
+
+

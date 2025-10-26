@@ -1,0 +1,1366 @@
+[
+    {
+        "question_en": "What does the model do?",
+        "answer_en": "The model predicts the breed of cattle or buffalo based on the uploaded image.",
+        "question_hi": "मॉडल क्या करता है?",
+        "answer_hi": "मॉडल अपलोड की गई छवि के आधार पर मवेशियों या भैंस की नस्ल की भविष्यवाणी करता है।"
+    },
+    {
+        "question_en": "How should I prepare the image for prediction?",
+        "answer_en": "Resize the image to 300x300 pixels and ensure it is clear, focusing on the full body of the animal.",
+        "question_hi": "मुझे भविष्यवाणी के लिए छवि कैसे तैयार करनी चाहिए?",
+        "answer_hi": "छवि को 300x300 पिक्सेल पर आकार दें और यह सुनिश्चित करें कि यह स्पष्ट है, जानवर के पूर्ण शरीर पर ध्यान केंद्रित करना।"
+    },
+    {
+        "question_en": "What is the accuracy of the breed prediction model?",
+        "answer_en": "The model achieves around 92% accuracy in breed prediction.",
+        "question_hi": "नस्ल की भविष्यवाणी मॉडल की सटीकता क्या है?",
+        "answer_hi": "मॉडल नस्ल की भविष्यवाणी में लगभग 92% सटीकता प्राप्त करता है।"
+    },
+    {
+        "question_en": "What is the origin of Gir cattle?",
+        "answer_en": "Gir cattle originate from Gujarat, India, and are known for their high milk yield and resilience.",
+        "question_hi": "गिर मवेशियों की उत्पत्ति क्या है?",
+        "answer_hi": "गिर मवेशी गुजरात, भारत से उत्पन्न होते हैं, और उनकी उच्च दूध की उपज और लचीलापन के लिए जाने जाते हैं।"
+    },
+    {
+        "question_en": "Where do Murrah buffaloes come from?",
+        "answer_en": "Murrah buffaloes are originally from Haryana and Punjab in India, famous for their high milk production.",
+        "question_hi": "मुर्राह भैंस कहाँ से आती है?",
+        "answer_hi": "मुर्राह भैंस मूल रूप से भारत में हरियाणा और पंजाब के हैं, जो अपने उच्च दूध उत्पादन के लिए प्रसिद्ध हैं।"
+    },
+    {
+        "question_en": "What are common health issues in cattle?",
+        "answer_en": "Common health issues include mastitis, foot-and-mouth disease, bloat, and parasitic infections.",
+        "question_hi": "मवेशियों में सामान्य स्वास्थ्य मुद्दे क्या हैं?",
+        "answer_hi": "सामान्य स्वास्थ्य मुद्दों में मास्टिटिस, पैर और मुंह की बीमारी, ब्लोट और परजीवी संक्रमण शामिल हैं।"
+    },
+    {
+        "question_en": "What are symptoms of mastitis in cattle?",
+        "answer_en": "Symptoms include swelling of the udder, reduced milk yield, abnormal milk (watery, clots), and heat in the udder region.",
+        "question_hi": "मवेशियों में मास्टिटिस के लक्षण क्या हैं?",
+        "answer_hi": "लक्षणों में udder की सूजन, दूध की उपज में कमी, असामान्य दूध (पानी, थक्के), और udder क्षेत्र में गर्मी शामिल हैं।"
+    },
+    {
+        "question_en": "What are common diseases in buffaloes?",
+        "answer_en": "Buffaloes commonly suffer from Foot-and-Mouth Disease, Hemorrhagic Septicemia, and Internal Parasites.",
+        "question_hi": "भैंसों में सामान्य बीमारियां क्या हैं?",
+        "answer_hi": "भैंस आमतौर पर पैर और मुंह की बीमारी, रक्तस्रावी सेप्टिसीमिया और आंतरिक परजीवी से पीड़ित होती हैं।"
+    },
+    {
+        "question_en": "What is the average milk production of Gir cattle?",
+        "answer_en": "Gir cattle typically produce 15-20 liters of milk per day under good management.",
+        "question_hi": "जीआईआर मवेशियों का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "जीआईआर मवेशी आम तौर पर अच्छे प्रबंधन के तहत प्रति दिन 15-20 लीटर दूध का उत्पादन करते हैं।"
+    },
+    {
+        "question_en": "How much milk does a Murrah buffalo produce daily?",
+        "answer_en": "A healthy Murrah buffalo can produce about 10-15 liters of milk per day.",
+        "question_hi": "मुर्राह भैंस का प्रतिदिन कितना दूध पैदा होता है?",
+        "answer_hi": "एक स्वस्थ मुर्राह भैंस प्रति दिन लगभग 10-15 लीटर दूध का उत्पादन कर सकती है।"
+    },
+    {
+        "question_en": "What should be the diet of cattle?",
+        "answer_en": "Cattle diet should include green fodder (grass, legumes), dry fodder (hay, straw), concentrates (grains), and mineral supplements.",
+        "question_hi": "मवेशियों का आहार क्या होना चाहिए?",
+        "answer_hi": "मवेशी आहार में हरे चारे (घास, फलियां), सूखे चारे (घास, पुआल), सांद्रता (अनाज), और खनिज की खुराक शामिल होनी चाहिए।"
+    },
+    {
+        "question_en": "What do buffaloes eat?",
+        "answer_en": "Buffaloes eat green fodder, dry fodder, and specially prepared concentrate feeds rich in energy and proteins.",
+        "question_hi": "भैंस क्या खाते हैं?",
+        "answer_hi": "भैंस हरे चारे, सूखे चारे, और विशेष रूप से तैयार किए गए ध्यान केंद्रित फ़ीड को ऊर्जा और प्रोटीन में समृद्ध करते हैं।"
+    },
+    {
+        "question_en": "How often should cattle be checked by a veterinarian?",
+        "answer_en": "It is recommended to have veterinary check-ups at least once every three months, or immediately if symptoms of illness appear.",
+        "question_hi": "एक पशुचिकित्सा द्वारा मवेशियों की कितनी बार जाँच की जानी चाहिए?",
+        "answer_hi": "हर तीन महीने में कम से कम एक बार पशु चिकित्सा चेक-अप करने की सिफारिश की जाती है, या तुरंत अगर बीमारी के लक्षण दिखाई देते हैं।"
+    },
+    {
+        "question_en": "What is the lifespan of cattle?",
+        "answer_en": "Cattle typically live between 15 to 20 years depending on breed and management practices.",
+        "question_hi": "मवेशियों का जीवनकाल क्या है?",
+        "answer_hi": "मवेशी आमतौर पर नस्ल और प्रबंधन प्रथाओं के आधार पर 15 से 20 वर्षों के बीच रहते हैं।"
+    },
+    {
+        "question_en": "How to prevent diseases in cattle and buffalo?",
+        "answer_en": "Good hygiene, balanced nutrition, regular vaccinations, and proper shelter can help prevent most diseases.",
+        "question_hi": "मवेशियों और भैंस में बीमारियों को कैसे रोकें?",
+        "answer_hi": "अच्छी स्वच्छता, संतुलित पोषण, नियमित टीकाकरण और उचित आश्रय अधिकांश बीमारियों को रोकने में मदद कर सकते हैं।"
+    },
+    {
+        "question_en": "Can cattle and buffaloes be raised together?",
+        "answer_en": "Yes, but it is recommended to monitor their behavior carefully as they have different social and dietary needs.",
+        "question_hi": "क्या मवेशियों और भैंसों को एक साथ उठाया जा सकता है?",
+        "answer_hi": "हां, लेकिन यह उनके व्यवहार की सावधानीपूर्वक निगरानी करने की सिफारिश की जाती है क्योंकि उनके पास अलग -अलग सामाजिक और आहार संबंधी आवश्यकताएं हैं।"
+    },
+    {
+        "question_en": "What is the importance of proper hydration in cattle?",
+        "answer_en": "Proper hydration is essential for digestion, temperature regulation, and overall health. Lack of water can lead to serious health issues.",
+        "question_hi": "मवेशियों में उचित जलयोजन का क्या महत्व है?",
+        "answer_hi": "पाचन, तापमान विनियमन और समग्र स्वास्थ्य के लिए उचित जलयोजन आवश्यक है।पानी की कमी से स्वास्थ्य के गंभीर मुद्दे हो सकते हैं।"
+    },
+    {
+        "question_en": "What is the role of minerals in cattle diet?",
+        "answer_en": "Minerals like calcium, phosphorus, and magnesium are crucial for bone development, milk production, and metabolic functions.",
+        "question_hi": "मवेशी आहार में खनिजों की भूमिका क्या है?",
+        "answer_hi": "कैल्शियम, फास्फोरस और मैग्नीशियम जैसे खनिज हड्डी के विकास, दूध उत्पादन और चयापचय कार्यों के लिए महत्वपूर्ण हैं।"
+    },
+    {
+        "question_en": "What is mastitis in cattle?",
+        "answer_en": "Mastitis is an inflammation of the udder tissue in cattle, usually caused by bacterial infection.",
+        "question_hi": "मवेशियों में मास्टिटिस क्या है?",
+        "answer_hi": "मास्टिटिस मवेशियों में ऊदबिलाव ऊतक की सूजन है, जो आमतौर पर बैक्टीरिया के संक्रमण के कारण होता है।"
+    },
+    {
+        "question_en": "What are the symptoms of mastitis in cattle?",
+        "answer_en": "Symptoms include swelling of the udder, heat in the udder, abnormal milk (watery or clotted), pain during milking, and reduced milk yield.",
+        "question_hi": "मवेशियों में मास्टिटिस के लक्षण क्या हैं?",
+        "answer_hi": "लक्षणों में सूजन की सूजन, ऊदबिलाव में गर्मी, असामान्य दूध (पानी या क्लॉटेड), दूध के दौरान दर्द, और दूध की उपज में कमी शामिल है।"
+    },
+    {
+        "question_en": "How is mastitis treated in cattle?",
+        "answer_en": "Treatment involves proper hygiene during milking, administration of antibiotics prescribed by a veterinarian, and anti-inflammatory medicines. Maintaining good barn sanitation helps prevent recurrence.",
+        "question_hi": "मवेशियों में मास्टिटिस का इलाज कैसे किया जाता है?",
+        "answer_hi": "उपचार में दूध देने के दौरान उचित स्वच्छता, एक पशुचिकित्सा द्वारा निर्धारित एंटीबायोटिक दवाओं का प्रशासन और विरोधी भड़काऊ दवाएं शामिल हैं।अच्छा खलिहान स्वच्छता बनाए रखने से पुनरावृत्ति को रोकने में मदद मिलती है।"
+    },
+    {
+        "question_en": "What is Foot-and-Mouth Disease (FMD)?",
+        "answer_en": "FMD is a highly contagious viral disease affecting cattle, buffaloes, and other cloven-hoofed animals, causing fever and blister-like sores in the mouth and feet.",
+        "question_hi": "पैर और मुंह की बीमारी (FMD) क्या है?",
+        "answer_hi": "एफएमडी एक अत्यधिक संक्रामक वायरल बीमारी है जो मवेशियों, भैंसों और अन्य क्लोवन-हूफ़ेड जानवरों को प्रभावित करती है, जिससे मुंह और पैरों में बुखार और फफोले जैसे घाव होते हैं।"
+    },
+    {
+        "question_en": "What are the symptoms of FMD in cattle and buffaloes?",
+        "answer_en": "Symptoms include fever, blisters in the mouth and hooves, excessive salivation, lameness, loss of appetite, and decreased milk production.",
+        "question_hi": "मवेशियों और भैंसों में एफएमडी के लक्षण क्या हैं?",
+        "answer_hi": "लक्षणों में बुखार, मुंह में फफोले और खुरों में फफोले, अत्यधिक लार, लंगड़ापन, भूख कम होने और दूध उत्पादन में कमी शामिल है।"
+    },
+    {
+        "question_en": "How is Foot-and-Mouth Disease treated?",
+        "answer_en": "There is no specific cure. Supportive care includes isolation, good nutrition, and wound management. Vaccination is the best preventive practice.",
+        "question_hi": "पैर और मुंह की बीमारी का इलाज कैसे किया जाता है?",
+        "answer_hi": "कोई विशिष्ट इलाज नहीं है।सहायक देखभाल में अलगाव, अच्छा पोषण और घाव प्रबंधन शामिल हैं।टीकाकरण सबसे अच्छा निवारक अभ्यास है।"
+    },
+    {
+        "question_en": "What is Hemorrhagic Septicemia?",
+        "answer_en": "Hemorrhagic Septicemia is a bacterial disease in cattle and buffaloes caused by Pasteurella multocida, resulting in sudden death and severe swelling in the neck and brisket area.",
+        "question_hi": "रक्तस्रावी सेप्टिसीमिया क्या है?",
+        "answer_hi": "रक्तस्रावी सेप्टिसीमिया मवेशी और भैंस में एक बैक्टीरियल रोग है जो पास्टुरेला मल्टीकोसा के कारण होता है, जिसके परिणामस्वरूप अचानक मृत्यु और गर्दन और ब्रिस्केट क्षेत्र में गंभीर सूजन होती है।"
+    },
+    {
+        "question_en": "What are the symptoms of Hemorrhagic Septicemia in cattle and buffaloes?",
+        "answer_en": "Symptoms include fever, swelling of the neck and brisket, difficulty breathing, depression, and sudden death in severe cases.",
+        "question_hi": "मवेशियों और भैंसों में रक्तस्रावी सेप्टीसीमिया के लक्षण क्या हैं?",
+        "answer_hi": "लक्षणों में बुखार, गर्दन की सूजन और ब्रिस्केट, सांस लेने में कठिनाई, अवसाद और गंभीर मामलों में अचानक मृत्यु शामिल हैं।"
+    },
+    {
+        "question_en": "How is Hemorrhagic Septicemia treated?",
+        "answer_en": "Treatment includes prompt administration of antibiotics and supportive care such as fluids and anti-inflammatory drugs. Vaccination is key for prevention.",
+        "question_hi": "रक्तस्रावी सेप्टिसीमिया का इलाज कैसे किया जाता है?",
+        "answer_hi": "उपचार में एंटीबायोटिक दवाओं का त्वरित प्रशासन और सहायक देखभाल जैसे तरल पदार्थ और विरोधी भड़काऊ दवाएं शामिल हैं।टीकाकरण रोकथाम के लिए महत्वपूर्ण है।"
+    },
+    {
+        "question_en": "What are Internal Parasites in cattle and buffaloes?",
+        "answer_en": "Internal parasites include worms such as roundworms, liver flukes, and tapeworms that infect the digestive system of cattle and buffaloes.",
+        "question_hi": "मवेशियों और भैंसों में आंतरिक परजीवी क्या हैं?",
+        "answer_hi": "आंतरिक परजीवी में कीड़े शामिल हैं जैसे कि राउंडवॉर्म, यकृत फ्लुक, और टैपवार्म जो मवेशियों और भैंसों की पाचन तंत्र को संक्रमित करते हैं।"
+    },
+    {
+        "question_en": "What are the symptoms of internal parasite infestation in cattle and buffaloes?",
+        "answer_en": "Symptoms include weight loss, diarrhea, poor growth, anemia, and a rough coat.",
+        "question_hi": "मवेशियों और भैंसों में आंतरिक परजीवी संक्रमण के लक्षण क्या हैं?",
+        "answer_hi": "लक्षणों में वजन घटाने, दस्त, खराब वृद्धि, एनीमिया और एक मोटा कोट शामिल हैं।"
+    },
+    {
+        "question_en": "How are internal parasites treated in cattle and buffaloes?",
+        "answer_en": "Treatment involves regular deworming using appropriate anthelmintics prescribed by a veterinarian and maintaining good pasture hygiene to reduce reinfection.",
+        "question_hi": "मवेशियों और भैंसों में आंतरिक परजीवी का इलाज कैसे किया जाता है?",
+        "answer_hi": "उपचार में एक पशुचिकित्सा द्वारा निर्धारित उपयुक्त एंथेलमिंटिक्स का उपयोग करके नियमित रूप से डेवर्मिंग शामिल है और सुदृढीकरण को कम करने के लिए अच्छे चारागाह स्वच्छता बनाए रखना।"
+    },
+    {
+        "question_en": "What is the ideal diet for better milk production in cattle?",
+        "answer_en": "For better milk production, cattle should be fed a balanced diet consisting of green fodder (grass, legumes), dry fodder (hay, straw), energy-rich concentrates (grains like maize and barley), protein supplements (oilseed cakes), and mineral blocks (calcium, phosphorus, magnesium). Adequate clean water is essential.",
+        "question_hi": "मवेशियों में बेहतर दूध उत्पादन के लिए आदर्श आहार क्या है?",
+        "answer_hi": "बेहतर दूध उत्पादन के लिए, मवेशियों को एक संतुलित आहार खिलाया जाना चाहिए जिसमें हरे चारे (घास, फलियां), सूखे चारे (घास, पुआल), ऊर्जा-समृद्ध सांद्रता (मक्का और जौ की तरह अनाज), प्रोटीन की खुराक (तिलहन केक), और खनिज ब्लॉक (कैल्शियम, फॉस्फोरस, मैग्नेसियम) शामिल हैं।पर्याप्त साफ पानी आवश्यक है।"
+    },
+    {
+        "question_en": "What is the ideal diet for better milk production in buffaloes?",
+        "answer_en": "Buffaloes require a similar balanced diet: high-quality green fodder, dry roughage, concentrates rich in energy and protein, and mineral supplements. They respond well to high-fiber diets, and proper hydration is crucial for optimal milk yield.",
+        "question_hi": "भैंस में बेहतर दूध उत्पादन के लिए आदर्श आहार क्या है?",
+        "answer_hi": "भैंसों को एक समान संतुलित आहार की आवश्यकता होती है: उच्च-गुणवत्ता वाले हरे चारे, सूखे रफेज, ​​ऊर्जा और प्रोटीन में समृद्ध, और खनिज की खुराक।वे उच्च-फाइबर आहार के लिए अच्छी तरह से प्रतिक्रिया करते हैं, और इष्टतम दूध की उपज के लिए उचित जलयोजन महत्वपूर्ण है।"
+    },
+    {
+        "question_en": "How important is green fodder for cattle and buffalo health?",
+        "answer_en": "Green fodder provides essential vitamins, minerals, and fiber necessary for healthy digestion, better milk yield, and overall immunity. It should form at least 40-60% of their daily intake.",
+        "question_hi": "मवेशी और भैंस के स्वास्थ्य के लिए हरे रंग का चारा कितना महत्वपूर्ण है?",
+        "answer_hi": "ग्रीन चारा आवश्यक विटामिन, खनिज और स्वस्थ पाचन, बेहतर दूध की उपज और समग्र प्रतिरक्षा के लिए आवश्यक फाइबर प्रदान करता है।यह उनके दैनिक सेवन का कम से कम 40-60% होना चाहिए।"
+    },
+    {
+        "question_en": "Why are concentrates important in cattle and buffalo diet?",
+        "answer_en": "Concentrates provide high energy and protein needed for lactating animals to meet their higher metabolic demands, thus improving milk yield and maintaining body condition.",
+        "question_hi": "मवेशी और भैंस आहार में ध्यान केंद्रित क्यों हैं?",
+        "answer_hi": "ध्यान केंद्रित करने वाले जानवरों को अपनी उच्च चयापचय मांगों को पूरा करने के लिए स्तनपान कराने के लिए आवश्यक उच्च ऊर्जा और प्रोटीन प्रदान करते हैं, इस प्रकार दूध की उपज में सुधार और शरीर की स्थिति को बनाए रखना।"
+    },
+    {
+        "question_en": "How much clean water should cattle and buffaloes drink daily?",
+        "answer_en": "A healthy adult cow or buffalo should drink around 50-100 liters of clean water daily, depending on body weight, climate, and production stage.",
+        "question_hi": "मवेशियों और भैंसों को रोजाना कितना साफ पानी पीना चाहिए?",
+        "answer_hi": "एक स्वस्थ वयस्क गाय या भैंस को शरीर के वजन, जलवायु और उत्पादन चरण के आधार पर रोजाना लगभग 50-100 लीटर स्वच्छ पानी पीना चाहिए।"
+    },
+    {
+        "question_en": "What role do mineral supplements play in cattle and buffalo health?",
+        "answer_en": "Mineral supplements ensure adequate intake of calcium, phosphorus, magnesium, and trace elements needed for strong bones, proper metabolic function, reproduction, and milk production.",
+        "question_hi": "मवेशियों और भैंस के स्वास्थ्य में खनिज की खुराक क्या भूमिका निभाती है?",
+        "answer_hi": "खनिज की खुराक कैल्शियम, फास्फोरस, मैग्नीशियम का पर्याप्त सेवन सुनिश्चित करती है, और मजबूत हड्डियों, उचित चयापचय कार्य, प्रजनन और दूध उत्पादन के लिए आवश्यक तत्वों का पता लगाती है।"
+    },
+    {
+        "question_en": "How can diet prevent common diseases in cattle and buffaloes?",
+        "answer_en": "A balanced diet improves immune function, reduces metabolic disorders like ketosis or bloat, and prevents deficiencies that lead to poor health. Regular inclusion of roughage prevents digestive issues.",
+        "question_hi": "आहार मवेशियों और भैंसों में आम बीमारियों को कैसे रोक सकता है?",
+        "answer_hi": "एक संतुलित आहार प्रतिरक्षा समारोह में सुधार करता है, केटोसिस या ब्लोट जैसे चयापचय संबंधी विकारों को कम करता है, और उन कमियों को रोकता है जो खराब स्वास्थ्य को जन्म देते हैं।रफेज का नियमित समावेश पाचन मुद्दों को रोकता है।"
+    },
+    {
+        "question_en": "What are bad feeding practices that should be avoided?",
+        "answer_en": "Avoid feeding moldy fodder, sudden changes in diet, excessive grain feeding without roughage, poor-quality concentrates, and lack of clean water, as these lead to digestive disorders, reduced milk yield, and poor animal health.",
+        "question_hi": "खराब फीडिंग प्रथाओं से बचा जाना चाहिए?",
+        "answer_hi": "फफूंदीदार चारे को खिलाने से बचें, आहार में अचानक परिवर्तन, बिना किसी न किसी तरह के अनाज खिलाने, खराब-गुणवत्ता वाले ध्यान केंद्रित, और स्वच्छ पानी की कमी, क्योंकि ये पाचन विकारों, दूध की उपज में कमी, और गरीब पशु स्वास्थ्य को जन्म देते हैं।"
+    },
+    {
+        "question_en": "What is the best feeding schedule for dairy cattle and buffaloes?",
+        "answer_en": "It is recommended to feed cattle and buffaloes multiple times per day (at least twice: morning and evening), ensuring a consistent amount of green fodder, dry roughage, concentrates, and minerals, with continuous access to clean water.",
+        "question_hi": "डेयरी मवेशियों और भैंसों के लिए सबसे अच्छा फीडिंग शेड्यूल क्या है?",
+        "answer_hi": "यह प्रति दिन कई बार मवेशियों और भैंसों को खिलाने की सिफारिश की जाती है (कम से कम दो बार: सुबह और शाम), स्वच्छ पानी तक निरंतर पहुंच के साथ, हरे चारा, सूखे रफेज, ​​सांद्रता और खनिजों की लगातार मात्रा सुनिश्चित करना।"
+    },
+    {
+        "question_en": "How does proper nutrition affect the lifespan of cattle and buffaloes?",
+        "answer_en": "Proper balanced nutrition reduces the risk of diseases, maintains body condition, ensures better reproductive health, supports sustained milk production, and contributes to a longer productive lifespan (up to 15-20 years).",
+        "question_hi": "मवेशियों और भैंसों के जीवनकाल को उचित पोषण कैसे प्रभावित करता है?",
+        "answer_hi": "उचित संतुलित पोषण बीमारियों के जोखिम को कम करता है, शरीर की स्थिति को बनाए रखता है, बेहतर प्रजनन स्वास्थ्य सुनिश्चित करता है, निरंतर दूध उत्पादन का समर्थन करता है, और एक लंबे उत्पादक जीवनकाल (15-20 वर्ष तक) में योगदान देता है।"
+    },
+    {
+        "question_en": "What is the amount of milk yield in Alambadi?",
+        "answer_en": "500-700 kg/lactation",
+        "question_hi": "अलंबादी में दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "500-700 किग्रा/स्तनपान"
+    },
+    {
+        "question_en": " in which regions Alambadi is found?",
+        "answer_en": "Tamil Nadu (Dharmapuri, Salem)",
+        "question_hi": "किस क्षेत्रों में अलंबादी पाई जाती है?",
+        "answer_hi": "तमिलनाडु (धर्मपुरी, सलेम)"
+    },
+    {
+        "question_en": "What is the price of this breed?",
+        "answer_en": "₹40,000–₹80,000",
+        "question_hi": "इस नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 40,000- ₹ 80,000"
+    },
+    {
+        "question_en": "What is the amount of milk Amritmahal yield?",
+        "answer_en": "500–600 kg/lactation",
+        "question_hi": "दूध अमृतमहल उपज की मात्रा क्या है?",
+        "answer_hi": "500-600 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Amritmahal Found in which regions?",
+        "answer_en": "Karnataka (Chikmagalur, Chitradurga)",
+        "question_hi": "अमृतमहल ने किन क्षेत्रों में पाया?",
+        "answer_hi": "कर्नाटक (चिकमगलुर, चित्रादुर्ग)"
+    },
+    {
+        "question_en": "What is the price of Amritmahal breed?",
+        "answer_en": "₹50,000–₹1 lakh",
+        "question_hi": "अमृतमहल नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 50,000- ₹ 1 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Ayrshire yield?",
+        "answer_en": "4,500–6,000 kg/year",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "4,500–6,000 किलोग्राम/वर्ष"
+    },
+    {
+        "question_en": "Ayrshire Found in which regions?",
+        "answer_en": "Scotland, now worldwide",
+        "question_hi": "Ayrshire किस क्षेत्रों में पाया गया?",
+        "answer_hi": "स्कॉटलैंड, अब दुनिया भर में"
+    },
+    {
+        "question_en": "What is the price of Ayrshire breed?",
+        "answer_en": "₹1.5–₹2.5 lakh",
+        "question_hi": "Ayrshire नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 1.5- ₹ 2.5 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Banni yield?",
+        "answer_en": "1,500–2,000 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "1,500–2,000 किलोग्राम/स्तनपान"
+    },
+    {
+        "question_en": "Banni Found in which regions?",
+        "answer_en": "Kutch (Gujarat)",
+        "question_hi": "बन्नी को किन क्षेत्रों में पाया गया?",
+        "answer_hi": "कच्छ (गुजरात)"
+    },
+    {
+        "question_en": "What is the price of Banni breed?",
+        "answer_en": "₹60,000–₹1.5 lakh",
+        "question_hi": "बनी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 60,000- ₹ 1.5 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Bargur yield?",
+        "answer_en": "400–600 kg/lactation",
+        "question_hi": "दूध बरगुर उपज की मात्रा क्या है?",
+        "answer_hi": "400-600 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Bargur Found in which regions?",
+        "answer_en": "Tamil Nadu (Erode)",
+        "question_hi": "बरगुर ने किन क्षेत्रों में पाया?",
+        "answer_hi": "तमिलनाडु (इरोड)"
+    },
+    {
+        "question_en": "What is the price of Bargur breed?",
+        "answer_en": "₹50,000–₹1 lakh",
+        "question_hi": "बरगुर नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 50,000- ₹ 1 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Deoni yield?",
+        "answer_en": "900–1,200 kg/lactation",
+        "question_hi": "दूध देनी की उपज की मात्रा क्या है?",
+        "answer_hi": "900-1,200 किलोग्राम/स्तनपान"
+    },
+    {
+        "question_en": "Deoni Found in which regions?",
+        "answer_en": "Maharashtra (Latur, Osmanabad), Karnataka",
+        "question_hi": "देओनी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "महाराष्ट्र (लटूर, उस्मानबाद), कर्नाटक"
+    },
+    {
+        "question_en": "What is the price of Deoni breed?",
+        "answer_en": "₹60,000–₹1 lakh",
+        "question_hi": "Deoni नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 60,000- ₹ 1 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Dangi yield?",
+        "answer_en": "500–800 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "500-800 किग्रा/स्तनपान"
+    },
+    {
+        "question_en": "Dangi Found in which regions?",
+        "answer_en": "Maharashtra (Nasik, Ahmednagar)",
+        "question_hi": "डांगी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "महाराष्ट्र (नासिक, अहमदनगर)"
+    },
+    {
+        "question_en": "What is the price of Dangi breed?",
+        "answer_en": "₹40,000–₹80,000",
+        "question_hi": "डांगी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 40,000- ₹ 80,000"
+    },
+    {
+        "question_en": "What is the amount of milk Friesian yield?",
+        "answer_en": "6,000–7,000 kg/year",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "6,000-7,000 किलोग्राम/वर्ष"
+    },
+    {
+        "question_en": "Friesian Found in which regions?",
+        "answer_en": "Origin: Netherlands, now worldwide",
+        "question_hi": "फ्राइज़ियन ने किन क्षेत्रों में पाया?",
+        "answer_hi": "मूल: नीदरलैंड, अब दुनिया भर में"
+    },
+    {
+        "question_en": "What is the price of Friesian breed?",
+        "answer_en": "₹2–₹3 lakh",
+        "question_hi": "फ्राइज़ियन नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 2– ₹ 3 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Gir yield?",
+        "answer_en": "1,500–1,800 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "1,500–1,800 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Gir Found in which regions?",
+        "answer_en": "Gujarat (Gir forest, Junagadh, Bhavnagar)",
+        "question_hi": "गिर किस क्षेत्रों में मिला?",
+        "answer_hi": "गुजरात (गिर वन, जुनागढ़, भवनगर)"
+    },
+    {
+        "question_en": "What is the price of Gir breed?",
+        "answer_en": "₹70,000–₹1.5 lakh",
+        "question_hi": "गिर नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 70,000- ₹ 1.5 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Hallikar yield?",
+        "answer_en": "500–600 kg/lactation",
+        "question_hi": "दूध हॉलिकर उपज की मात्रा क्या है?",
+        "answer_hi": "500-600 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Hallikar Found in which regions?",
+        "answer_en": "Karnataka (Tumkur, Mysuru)",
+        "question_hi": "हॉलिकर ने किन क्षेत्रों में पाया?",
+        "answer_hi": "कर्नाटक (ट्यूमरकुर, मैसुरु)"
+    },
+    {
+        "question_en": "What is the price of Hallikar breed?",
+        "answer_en": "₹40,000–₹90,000",
+        "question_hi": "हॉलिकर नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 40,000- ₹ 90,000"
+    },
+    {
+        "question_en": "What is the amount of milk Hariana yield?",
+        "answer_en": "600–800 kg/lactation",
+        "question_hi": "दूध हरियाना उपज की मात्रा क्या है?",
+        "answer_hi": "600-800 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Hariana Found in which regions?",
+        "answer_en": "Haryana, Uttar Pradesh, Rajasthan",
+        "question_hi": "हरियाना ने किन क्षेत्रों में पाया?",
+        "answer_hi": "हरियाणा, उत्तर प्रदेश, राजस्थान"
+    },
+    {
+        "question_en": "What is the price of Harianas breed?",
+        "answer_en": "₹50,000–₹1 lakh",
+        "question_hi": "हरियानास नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 50,000- ₹ 1 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Jaffarabadi yield?",
+        "answer_en": "1,500–2,000 kg/lactation",
+        "question_hi": "दूध जाफराबादी उपज की मात्रा क्या है?",
+        "answer_hi": "1,500–2,000 किलोग्राम/स्तनपान"
+    },
+    {
+        "question_en": "Jaffarabadi Found in which regions?",
+        "answer_en": "Gujarat (Junagadh, Jamnagar)",
+        "question_hi": "जाफराबादी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "गुजरात (जुनागढ़, जामनगर)"
+    },
+    {
+        "question_en": "What is the price of Jaffarabadi breed?",
+        "answer_en": "₹80,000–₹1.5 lakh",
+        "question_hi": "जाफराबादी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 80,000- ₹ 1.5 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Jersey yield?",
+        "answer_en": "4,000–5,000 kg/year",
+        "question_hi": "दूध जर्सी की उपज की मात्रा क्या है?",
+        "answer_hi": "4,000-5,000 किग्रा/वर्ष"
+    },
+    {
+        "question_en": "Jersey Found in which regions?",
+        "answer_en": "Origin: Jersey (UK), now worldwide",
+        "question_hi": "जर्सी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "मूल: जर्सी (यूके), अब दुनिया भर में"
+    },
+    {
+        "question_en": "What is the price of Jerseys breed?",
+        "answer_en": "₹1.5–₹2 lakh",
+        "question_hi": "जर्सी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 1.5– ₹ 2 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Kankrej yield?",
+        "answer_en": "1,400–1,600 kg/lactation",
+        "question_hi": "दूध कांकेज उपज की मात्रा क्या है?",
+        "answer_hi": "1,400–1,600 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Kankrej Found in which regions?",
+        "answer_en": "Gujarat (Banaskantha, Mehsana), Rajasthan",
+        "question_hi": "कांकेज को किन क्षेत्रों में पाया गया?",
+        "answer_hi": "गुजरात (बानस्कांथा, मेहसाना), राजस्थान"
+    },
+    {
+        "question_en": "What is the price of Kankrej breed?",
+        "answer_en": "₹60,000–₹1.2 lakh",
+        "question_hi": "कांकेज नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 60,000- ₹ 1.2 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Khillari yield?",
+        "answer_en": "500–700 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "500-700 किग्रा/स्तनपान"
+    },
+    {
+        "question_en": "Khillari Found in which regions?",
+        "answer_en": "Maharashtra (Satara, Sangli, Solapur)",
+        "question_hi": "ख़िलारी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "महाराष्ट्र (सतारा, संगली, सोलापुर)"
+    },
+    {
+        "question_en": "What is the price of Khillari breed?",
+        "answer_en": "₹40,000–₹80,000",
+        "question_hi": "खिलरी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 40,000- ₹ 80,000"
+    },
+    {
+        "question_en": "What is the amount of milk Lal Kandhari yield?",
+        "answer_en": "600–800 kg/lactation",
+        "question_hi": "दूध लाल कंधारी उपज की मात्रा क्या है?",
+        "answer_hi": "600-800 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Lal Kandhari Found in which regions?",
+        "answer_en": "Maharashtra (Osmanabad, Latur)",
+        "question_hi": "लाल कंधारी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "महाराष्ट्र (उस्मानबाद, लटूर)"
+    },
+    {
+        "question_en": "What is the price of Lal Kandhari breed?",
+        "answer_en": "₹40,000–₹70,000",
+        "question_hi": "लाल कंधारी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 40,000- ₹ 70,000"
+    },
+    {
+        "question_en": "What is the amount of milk Malvi yield?",
+        "answer_en": "500–600 kg/lactation",
+        "question_hi": "दूध मालवी उपज की मात्रा क्या है?",
+        "answer_hi": "500-600 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Malvi Found in which regions?",
+        "answer_en": "Madhya Pradesh, Rajasthan",
+        "question_hi": "मालवी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "मध्य प्रदेश, राजस्थान"
+    },
+    {
+        "question_en": "What is the price of Malvi breed?",
+        "answer_en": "₹30,000–₹60,000",
+        "question_hi": "मालवी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 30,000- ₹ 60,000"
+    },
+    {
+        "question_en": "What is the amount of milk Murrah yield?",
+        "answer_en": "1,800–2,500 kg/lactation (8–16 L/day)",
+        "question_hi": "दूध मुर्राह उपज की मात्रा क्या है?",
+        "answer_hi": "1,800–2,500 किग्रा/लैक्टेशन (8-16 एल/दिन)"
+    },
+    {
+        "question_en": "Murrah Found in which regions?",
+        "answer_en": "Haryana, Punjab, Delhi, UP",
+        "question_hi": "मुर्राह ने किन क्षेत्रों में पाया?",
+        "answer_hi": "हरियाणा, पंजाब, दिल्ली, यूपी"
+    },
+    {
+        "question_en": "What is the price of this Murrah breed?",
+        "answer_en": "₹70,000–₹2 lakh",
+        "question_hi": "इस मुर्राह नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 70,000- ₹ 2 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Nagori yield?",
+        "answer_en": "500–800 kg/lactation",
+        "question_hi": "दूध नागोरी उपज की मात्रा क्या है?",
+        "answer_hi": "500-800 किग्रा/स्तनपान"
+    },
+    {
+        "question_en": "Nagori Found in which regions?",
+        "answer_en": "Rajasthan (Nagaur district)",
+        "question_hi": "नागोरी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "राजस्थान (नागौर जिला)"
+    },
+    {
+        "question_en": "What is the price of Nagori breed?",
+        "answer_en": "₹30,000–₹60,000",
+        "question_hi": "नागोरी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 30,000- ₹ 60,000"
+    },
+    {
+        "question_en": "What is the amount of milk Nagpuri yield?",
+        "answer_en": "800–1,200 kg/lactation",
+        "question_hi": "दूध नागपुरी उपज की मात्रा क्या है?",
+        "answer_hi": "800-1,200 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Nagpuri Found in which regions?",
+        "answer_en": "Maharashtra (Vidarbha region)",
+        "question_hi": "नागपुरी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "महाराष्ट्र (विदरभ क्षेत्र)"
+    },
+    {
+        "question_en": "What is the price of Nagpuri breed?",
+        "answer_en": "₹50,000–₹1 lakh",
+        "question_hi": "नागपुरी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 50,000- ₹ 1 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Nili Ravi yield?",
+        "answer_en": "1,800–2,500 kg/lactation (12–15 L/day)",
+        "question_hi": "मिल्क निली रवि उपज की मात्रा क्या है?",
+        "answer_hi": "1,800–2,500 किग्रा/लैक्टेशन (12–15 एल/दिन)"
+    },
+    {
+        "question_en": "Nili Ravi Found in which regions?",
+        "answer_en": "Punjab (India & Pakistan)",
+        "question_hi": "निली रवि ने किन क्षेत्रों में पाया?",
+        "answer_hi": "पंजाब (भारत और पाकिस्तान)"
+    },
+    {
+        "question_en": "What is the price of Nili Ravi breed?",
+        "answer_en": "₹70,000–₹1.5 lakh",
+        "question_hi": "नीली रवि नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 70,000- ₹ 1.5 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Nimari yield?",
+        "answer_en": "600–900 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "600-900 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Nimari Found in which regions?",
+        "answer_en": "Madhya Pradesh (Nimar region)",
+        "question_hi": "निमारी ने किन क्षेत्रों में पाया?",
+        "answer_hi": "मध्य प्रदेश (निमार क्षेत्र)"
+    },
+    {
+        "question_en": "What is the price of Nimari breed?",
+        "answer_en": "₹30,000–₹60,000",
+        "question_hi": "निमारी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 30,000- ₹ 60,000"
+    },
+    {
+        "question_en": "What is the amount of milk Ongole yield?",
+        "answer_en": "600–1,000 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "600-1,000 किलोग्राम/स्तनपान"
+    },
+    {
+        "question_en": "Ongole Found in which regions?",
+        "answer_en": "Andhra Pradesh (Prakasam, Nellore)",
+        "question_hi": "ओंगोल ने किन क्षेत्रों में पाया?",
+        "answer_hi": "आंध्र प्रदेश (प्रकसम, नेल्लोर)"
+    },
+    {
+        "question_en": "What is the price of Ongole breed?",
+        "answer_en": "₹40,000–₹80,000",
+        "question_hi": "ओंगोल नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 40,000- ₹ 80,000"
+    },
+    {
+        "question_en": "What is the amount of milk Pulikulam yield?",
+        "answer_en": "400–600 kg/lactation",
+        "question_hi": "दूध पुलिकुलम उपज की मात्रा क्या है?",
+        "answer_hi": "400-600 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Pulikulam Found in which regions?",
+        "answer_en": "Tamil Nadu (Madurai, Sivaganga)",
+        "question_hi": "पुलिकुलम किस क्षेत्रों में पाया गया?",
+        "answer_hi": "तमिलनाडु (मदुरै, शिवगंगा)"
+    },
+    {
+        "question_en": "What is the price of Pulikulam breed?",
+        "answer_en": "₹25,000–₹50,000",
+        "question_hi": "पुलिकुलम नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 25,000- ₹ 50,000"
+    },
+    {
+        "question_en": "What is the amount of milk Rathi yield?",
+        "answer_en": "1,250-1,800 kg/lactation",
+        "question_hi": "दूध रथी उपज की मात्रा क्या है?",
+        "answer_hi": "1,250-1,800 किलोग्राम/लैक्टेशन"
+    },
+    {
+        "question_en": "Rathi Found in which regions?",
+        "answer_en": "Rajasthan (Bikaner, Ganganagar)",
+        "question_hi": "रथी को किन क्षेत्रों में पाया गया?",
+        "answer_hi": "राजस्थान (बिकनेर, गंगानगर)"
+    },
+    {
+        "question_en": "What is the price of Rathi breed?",
+        "answer_en": "₹50,000-₹1.2 lakh",
+        "question_hi": "रथी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 50,000- ₹ 1.2 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Red Sindhi yield?",
+        "answer_en": "1,250-1,800 kg/lactation",
+        "question_hi": "दूध लाल सिंधी उपज की मात्रा क्या है?",
+        "answer_hi": "1,250-1,800 किलोग्राम/लैक्टेशन"
+    },
+    {
+        "question_en": "Red Sindhi Found in which regions?",
+        "answer_en": "Sindh (Pakistan); India (Andhra, Tamil Nadu, Assam)",
+        "question_hi": "रेड सिंधी को कौन से क्षेत्रों में मिला?",
+        "answer_hi": "सिंध (पाकिस्तान);भारत (आंध्र, तमिलनाडु, असम)"
+    },
+    {
+        "question_en": "What is the price of Red Sindhi breed?",
+        "answer_en": "₹50,000–₹1 lakh",
+        "question_hi": "लाल सिंधी नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 50,000- ₹ 1 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Sahiwal yield?",
+        "answer_en": "2,000-3,000 kg/lactation (10-15 L/day)",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "2,000-3,000 किग्रा/लैक्टेशन (10-15 एल/दिन)"
+    },
+    {
+        "question_en": " Sahiwal Found in which regions?",
+        "answer_en": "Punjab (Pakistan & India)",
+        "question_hi": "साहियाल ने किन क्षेत्रों में पाया?",
+        "answer_hi": "पंजाब (पाकिस्तान और भारत)"
+    },
+    {
+        "question_en": "What is the price of Sahiwal breed?",
+        "answer_en": "₹60,000-₹1.5 lakh",
+        "question_hi": "साहिवाल नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 60,000- ₹ 1.5 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Surti yield?",
+        "answer_en": "1,000-1,500 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "1,000-1,500 किलोग्राम/स्तनपान"
+    },
+    {
+        "question_en": "Surti Found in which regions?",
+        "answer_en": "Gujarat (Baroda, Surat)",
+        "question_hi": "सुरती ने किन क्षेत्रों में पाया?",
+        "answer_hi": "गुजरात (बड़ौदा, सूरत)"
+    },
+    {
+        "question_en": "What is the price of Surti breed?",
+        "answer_en": "₹50,000-₹1 lakh",
+        "question_hi": "सुरती नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 50,000- ₹ 1 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Tharparkar yield?",
+        "answer_en": "1,800-2,600 kg/lactation",
+        "question_hi": "दूध थारपार्क की उपज की मात्रा क्या है?",
+        "answer_hi": "1,800-2,600 किलोग्राम/लैक्टेशन"
+    },
+    {
+        "question_en": "Tharparkar breed Found in which regions?",
+        "answer_en": "Rajasthan (Thar desert, Barmer, Jaisalmer)",
+        "question_hi": "थारपार्कर नस्ल में कौन से क्षेत्रों में पाया गया?",
+        "answer_hi": "राजस्थान (थार डेजर्ट, बर्मर, जैसलमेर)"
+    },
+    {
+        "question_en": "What is the price of Tharparkar breed?",
+        "answer_en": "₹60,000-₹1.2 lakh",
+        "question_hi": "थारपार्कर नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 60,000- ₹ 1.2 लाख"
+    },
+    {
+        "question_en": "What is the amount of milk Toda yield?",
+        "answer_en": "400-600 kg/lactation",
+        "question_hi": "दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "400-600 किग्रा/लैक्टेशन"
+    },
+    {
+        "question_en": "Toda breed Found in which regions?",
+        "answer_en": "Nilgiri hills, Tamil Nadu (Toda tribes)",
+        "question_hi": "टोडा नस्ल किस क्षेत्रों में पाया गया?",
+        "answer_hi": "नीलगिरी हिल्स, तमिलनाडु (टोडा जनजाति)"
+    },
+    {
+        "question_en": "What is the price of Toda breed?",
+        "answer_en": "₹20,000-₹40,000",
+        "question_hi": "टोडा नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 20,000- ₹ 40,000"
+    },
+    {
+        "question_en": "What is the amount of milk yield of Umblachery?",
+        "answer_en": "500-700 kg/lactation",
+        "question_hi": "Umblachery की दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "500-700 किग्रा/स्तनपान"
+    },
+    {
+        "question_en": "Umblachery breed Found in which regions?",
+        "answer_en": "Tamil Nadu (Nagapattinam, Tiruvarur)",
+        "question_hi": "Umblachery नस्ल किस क्षेत्रों में पाया गया?",
+        "answer_hi": "तमिलनाडु (नागपट्टिनम, तिरुवरुर)"
+    },
+    {
+        "question_en": "What is the price of Umblachery  breed?",
+        "answer_en": "₹25,000-₹50,000",
+        "question_hi": "Umblachery नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 25,000- ₹ 50,000"
+    },
+    {
+        "question_en": "What is the amount of milk yield of Vechur?",
+        "answer_en": "400-500 kg/lactation (~2-3 L/day, high fat)",
+        "question_hi": "वीचुर की दूध की उपज की मात्रा क्या है?",
+        "answer_hi": "400-500 किग्रा/लैक्टेशन (~ 2-3 एल/दिन, उच्च वसा)"
+    },
+    {
+        "question_en": "vechur Found in which regions?",
+        "answer_en": "Kerala (Kottayam)",
+        "question_hi": "वेचुर ने किन क्षेत्रों में पाया?",
+        "answer_hi": "केरल (कोट्टायम)"
+    },
+    {
+        "question_en": "What is the price of Vechur breed?",
+        "answer_en": "₹30,000-₹70,000",
+        "question_hi": "वेचुर नस्ल की कीमत क्या है?",
+        "answer_hi": "₹ 30,000- ₹ 70,000"
+    },
+    {
+        "question_en": "Tell me about the Murrah breed.",
+        "answer_en": "Murrah is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे मुर्राह नस्ल के बारे में बताएं।",
+        "answer_hi": "मुर्राह एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Murrah breed?",
+        "answer_en": "The Murrah breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "मुर्राह नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "मुर्राह नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Murrah breed?",
+        "answer_en": "The Murrah breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "मुर्राह नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "मुर्राह नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    {
+        "question_en": "Tell me about the Nili Ravi breed.",
+        "answer_en": "Nili Ravi is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे निली रवि नस्ल के बारे में बताएं।",
+        "answer_hi": "निली रवि एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Nili Ravi breed?",
+        "answer_en": "The Nili Ravi breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "नील रवि नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "निली रवि नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Nili Ravi breed?",
+        "answer_en": "The Nili Ravi breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "नील रवि नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "नीली रवि नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर रोजाना 8 से 15 लीटर दूध के बीच पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Bhadawari breed.",
+        "answer_en": "Bhadawari is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे भदवरी नस्ल के बारे में बताएं।",
+        "answer_hi": "भदवरी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Bhadawari breed?",
+        "answer_en": "The Bhadawari breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "भदवरी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "भदवरी नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Bhadawari breed?",
+        "answer_en": "The Bhadawari breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "भदवरी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "भदावारी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर रोजाना 8 से 15 लीटर दूध का उत्पादन करती है।"
+    },
+    {
+        "question_en": "Tell me about the Mehsana breed.",
+        "answer_en": "Mehsana is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे मेहसाना नस्ल के बारे में बताएं।",
+        "answer_hi": "मेहसाना एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Mehsana breed?",
+        "answer_en": "The Mehsana breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "मेहसाना नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "मेहसाना नस्ल भारत से उत्पन्न है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Mehsana breed?",
+        "answer_en": "The Mehsana breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "मेहसाना नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "मेहसाना नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Surti breed.",
+        "answer_en": "Surti is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे सुरती नस्ल के बारे में बताएं।",
+        "answer_hi": "सुरती एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Surti breed?",
+        "answer_en": "The Surti breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "सुरती नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "सुरति नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Surti breed?",
+        "answer_en": "The Surti breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "सुरती नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "व्यक्तिगत स्वास्थ्य और खेती की प्रथाओं के आधार पर, सूरी नस्ल आमतौर पर 8 से 15 लीटर दूध का उत्पादन करती है।"
+    },
+    {
+        "question_en": "Tell me about the Jaffarabadi breed.",
+        "answer_en": "Jaffarabadi is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे जाफराबादी नस्ल के बारे में बताएं।",
+        "answer_hi": "जाफराबादी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Jaffarabadi breed?",
+        "answer_en": "The Jaffarabadi breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "जाफराबादी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "जाफराबादी नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Jaffarabadi breed?",
+        "answer_en": "The Jaffarabadi breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "जाफराबादी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "जाफराबादी नस्ल आम तौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर रोजाना 8 से 15 लीटर दूध का उत्पादन करती है।"
+    },
+    {
+        "question_en": "Tell me about the Nagpuri breed.",
+        "answer_en": "Nagpuri is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे नागपुरी नस्ल के बारे में बताएं।",
+        "answer_hi": "नागपुरी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Nagpuri breed?",
+        "answer_en": "The Nagpuri breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "नागपुरी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "नागपुरी नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Nagpuri breed?",
+        "answer_en": "The Nagpuri breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "नागपुरी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "नागपुरी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर प्रतिदिन 8 से 15 लीटर दूध का उत्पादन करती है।"
+    },
+    {
+        "question_en": "Tell me about the Pandharpuri breed.",
+        "answer_en": "Pandharpuri is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे पांडरपुरी नस्ल के बारे में बताएं।",
+        "answer_hi": "पांडरपुरी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Pandharpuri breed?",
+        "answer_en": "The Pandharpuri breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "पांडरपुरी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "पांडहरपुरी नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Pandharpuri breed?",
+        "answer_en": "The Pandharpuri breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "पांडरपुरी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "पांडरपुरी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर रोजाना 8 से 15 लीटर दूध का उत्पादन करती है।"
+    },
+    {
+        "question_en": "Tell me about the Marathwadi breed.",
+        "answer_en": "Marathwadi is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे मराथवाड़ी नस्ल के बारे में बताएं।",
+        "answer_hi": "मराथवाड़ी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Marathwadi breed?",
+        "answer_en": "The Marathwadi breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "मराथवाड़ी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "मराथवाड़ी नस्ल भारत से उत्पन्न है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Marathwadi breed?",
+        "answer_en": "The Marathwadi breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "मराथवाड़ी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "मराथवाड़ी नस्ल आम तौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Toda breed.",
+        "answer_en": "Toda is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे टोडा नस्ल के बारे में बताएं।",
+        "answer_hi": "टोडा एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Toda breed?",
+        "answer_en": "The Toda breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "टोडा नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "टोडा नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    
+    {
+        "question_en": "Tell me about the Amritmahal breed.",
+        "answer_en": "Amritmahal is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे अमृतमहल नस्ल के बारे में बताएं।",
+        "answer_hi": "अमृतमहल एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Amritmahal breed?",
+        "answer_en": "The Amritmahal breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "अमृतमहल नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "अमृतमहल नस्ल भारत से उत्पन्न है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Amritmahal breed?",
+        "answer_en": "The Amritmahal breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "अमृतमहल नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "अमृतमहल नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    {
+        "question_en": "Tell me about the Bachaur breed.",
+        "answer_en": "Bachaur is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे बचौर नस्ल के बारे में बताएं।",
+        "answer_hi": "बाचौर एक प्रमुख भारतीय मवेशी या भैंस की नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Bachaur breed?",
+        "answer_en": "The Bachaur breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "बाचौर नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "बचौर की नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Bachaur breed?",
+        "answer_en": "The Bachaur breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "बाचौर नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "बचौर की नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Deoni breed.",
+        "answer_en": "Deoni is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे देनी नस्ल के बारे में बताएं।",
+        "answer_hi": "देवनी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Deoni breed?",
+        "answer_en": "The Deoni breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "देवनी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "देवनी नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Deoni breed?",
+        "answer_en": "The Deoni breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "देवनी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "Deoni नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध प्रतिदिन पैदा करता है।"
+    },
+    {
+        "question_en": "Tell me about the Gir breed.",
+        "answer_en": "Gir is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे गिर नस्ल के बारे में बताएं।",
+        "answer_hi": "जीआईआर एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Gir breed?",
+        "answer_en": "The Gir breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "गिर नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "जीआईआर नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Gir breed?",
+        "answer_en": "The Gir breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "गिर नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "जीआईआर नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    {
+        "question_en": "Tell me about the Hallikar breed.",
+        "answer_en": "Hallikar is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे हॉलिकर नस्ल के बारे में बताएं।",
+        "answer_hi": "हॉलिकर एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Hallikar breed?",
+        "answer_en": "The Hallikar breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "हॉलिकर नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "हॉलिकर नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Hallikar breed?",
+        "answer_en": "The Hallikar breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "हॉलिकर नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "हॉलिकर नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    {
+        "question_en": "Tell me about the Hariana breed.",
+        "answer_en": "Hariana is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे हरियाना नस्ल के बारे में बताएं।",
+        "answer_hi": "हरियाना एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Hariana breed?",
+        "answer_en": "The Hariana breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "हरियाना नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "हरियाना नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Hariana breed?",
+        "answer_en": "The Hariana breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "हरियाना नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "हरियाना नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Krishna Valley breed.",
+        "answer_en": "Krishna Valley is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे कृष्णा घाटी नस्ल के बारे में बताएं।",
+        "answer_hi": "कृष्णा घाटी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Krishna Valley breed?",
+        "answer_en": "The Krishna Valley breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "कृष्णा घाटी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "कृष्णा घाटी की नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Krishna Valley breed?",
+        "answer_en": "The Krishna Valley breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "कृष्णा घाटी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "कृष्णा घाटी की नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Malvi breed.",
+        "answer_en": "Malvi is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे मालवी नस्ल के बारे में बताएं।",
+        "answer_hi": "मालवी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Malvi breed?",
+        "answer_en": "The Malvi breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "मालवी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "मालवी नस्ल भारत से उत्पन्न है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Malvi breed?",
+        "answer_en": "The Malvi breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "मालवी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "मालवी नस्ल आम तौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Mewati breed.",
+        "answer_en": "Mewati is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे मेवती नस्ल के बारे में बताएं।",
+        "answer_hi": "मेवती एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Mewati breed?",
+        "answer_en": "The Mewati breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "मेवती नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "मेवती नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Mewati breed?",
+        "answer_en": "The Mewati breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "मेवती नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "मेवती नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Nagori breed.",
+        "answer_en": "Nagori is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे नागोरी नस्ल के बारे में बताएं।",
+        "answer_hi": "नागोरी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Nagori breed?",
+        "answer_en": "The Nagori breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "नागोरी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "नागोरी नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Nagori breed?",
+        "answer_en": "The Nagori breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "नागोरी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "नागोरी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Nimari breed.",
+        "answer_en": "Nimari is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे निमारी नस्ल के बारे में बताएं।",
+        "answer_hi": "निमारी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Nimari breed?",
+        "answer_en": "The Nimari breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "निमारी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "निमारी नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Nimari breed?",
+        "answer_en": "The Nimari breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "निमारी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "निमारी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    
+    {
+        "question_en": "What is the origin of the Ongole breed?",
+        "answer_en": "The Ongole breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "ओंगोल नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "ओंगोल नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Ongole breed?",
+        "answer_en": "The Ongole breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "ओंगोल नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर, ऑनगोल नस्ल आम तौर पर 8 से 15 लीटर दूध का उत्पादन करता है।"
+    },
+    {
+        "question_en": "Tell me about the Ponwar breed.",
+        "answer_en": "Ponwar is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे पोंवर नस्ल के बारे में बताएं।",
+        "answer_hi": "पोनवर एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Ponwar breed?",
+        "answer_en": "The Ponwar breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "पोंवर नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "पोंवर नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Ponwar breed?",
+        "answer_en": "The Ponwar breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "पोंवर नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "पोंवर नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    {
+        "question_en": "Tell me about the Punganur breed.",
+        "answer_en": "Punganur is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे पुनगुर नस्ल के बारे में बताएं।",
+        "answer_hi": "पुनगुर एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Punganur breed?",
+        "answer_en": "The Punganur breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "पुंगनुर नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "पुनगुर नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Punganur breed?",
+        "answer_en": "The Punganur breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "पुंगनूर नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "व्यक्तिगत स्वास्थ्य और खेती की प्रथाओं के आधार पर, पेनगुर नस्ल आम तौर पर 8 से 15 लीटर दूध का उत्पादन करता है।"
+    },
+    {
+        "question_en": "Tell me about the Rathi breed.",
+        "answer_en": "Rathi is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे रती नस्ल के बारे में बताएं।",
+        "answer_hi": "रथी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Rathi breed?",
+        "answer_en": "The Rathi breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "रथी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "रथी नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Rathi breed?",
+        "answer_en": "The Rathi breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "रथी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "रथी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर रोजाना 8 से 15 लीटर दूध का उत्पादन करती है।"
+    },
+    {
+        "question_en": "Tell me about the Red Kandhari breed.",
+        "answer_en": "Red Kandhari is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे लाल कंधारी नस्ल के बारे में बताएं।",
+        "answer_hi": "रेड कंधारी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Red Kandhari breed?",
+        "answer_en": "The Red Kandhari breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "लाल कंधारी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "लाल कंधारी नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Red Kandhari breed?",
+        "answer_en": "The Red Kandhari breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "लाल कंधारी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "लाल कंधारी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    {
+        "question_en": "Tell me about the Red Sindhi breed.",
+        "answer_en": "Red Sindhi is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे लाल सिंधी नस्ल के बारे में बताएं।",
+        "answer_hi": "रेड सिंधी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Red Sindhi breed?",
+        "answer_en": "The Red Sindhi breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "लाल सिंधी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "लाल सिंधी नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Red Sindhi breed?",
+        "answer_en": "The Red Sindhi breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "लाल सिंधी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "लाल सिंधी नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    },
+    {
+        "question_en": "Tell me about the Sahiwal breed.",
+        "answer_en": "Sahiwal is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे साहियाल नस्ल के बारे में बताएं।",
+        "answer_hi": "साहिजल एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Sahiwal breed?",
+        "answer_en": "The Sahiwal breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "साहिवाल नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "साहियाल नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Sahiwal breed?",
+        "answer_en": "The Sahiwal breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "साहीवाल नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "साहियाल नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Siri breed.",
+        "answer_en": "Siri is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे सिरी नस्ल के बारे में बताएं।",
+        "answer_hi": "सिरी एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Siri breed?",
+        "answer_en": "The Siri breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "सिरी नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "सिरी की नस्ल भारत से उत्पन्न होती है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जानी जाती है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Siri breed?",
+        "answer_en": "The Siri breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "सिरी नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "सिरी नस्ल आम तौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होती है।"
+    },
+    {
+        "question_en": "Tell me about the Umblachery breed.",
+        "answer_en": "Umblachery is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे Umblachery नस्ल के बारे में बताएं।",
+        "answer_hi": "Umblachery एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Umblachery breed?",
+        "answer_en": "The Umblachery breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "Umblachery नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "Umblachery नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Umblachery breed?",
+        "answer_en": "The Umblachery breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "Umblachery नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर, आम तौर पर 8 से 15 लीटर दूध का उत्पादन होता है।"
+    },
+    {
+        "question_en": "Tell me about the Vechur breed.",
+        "answer_en": "Vechur is a prominent Indian cattle or buffalo breed, known for its unique characteristics, adaptability, and contribution to milk production.",
+        "question_hi": "मुझे वेचुर नस्ल के बारे में बताएं।",
+        "answer_hi": "वीचुर एक प्रमुख भारतीय मवेशी या भैंस नस्ल है, जो अपनी अनूठी विशेषताओं, अनुकूलनशीलता और दूध उत्पादन में योगदान के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the origin of the Vechur breed?",
+        "answer_en": "The Vechur breed originates from India, known for its historical and regional significance in livestock farming.",
+        "question_hi": "वेचुर नस्ल की उत्पत्ति क्या है?",
+        "answer_hi": "वीचुर नस्ल भारत से उत्पन्न होता है, जो पशुधन खेती में ऐतिहासिक और क्षेत्रीय महत्व के लिए जाना जाता है।"
+    },
+    {
+        "question_en": "What is the average milk production of the Vechur breed?",
+        "answer_en": "The Vechur breed typically produces between 8 to 15 liters of milk daily, depending on individual health and farming practices.",
+        "question_hi": "वेचुर नस्ल का औसत दूध उत्पादन क्या है?",
+        "answer_hi": "वेचुर नस्ल आमतौर पर व्यक्तिगत स्वास्थ्य और खेती प्रथाओं के आधार पर 8 से 15 लीटर दूध दैनिक रूप से पैदा होता है।"
+    }
+]
